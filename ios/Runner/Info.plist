@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>GeoMap Mobile</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>GeoMap Mobile membutuhkan akses lokasi GPS untuk pemetaan lapangan dan geotagging.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>GeoMap Mobile membutuhkan kamera untuk mengambil foto geotagging lapangan.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>GeoMap Mobile membutuhkan akses galeri untuk melampirkan foto survei.</string>
+</dict>
+</plist>

@@ -1,0 +1,42 @@
+name: geomap_mobile
+description: Aplikasi GIS lapangan offline-first untuk pemetaan, digitasi, dan sinkronisasi data spasial.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  archive: ^3.6.1
+  connectivity_plus: ^6.0.5
+  crypto: ^3.0.5
+  csv: ^6.0.0
+  excel: ^4.0.6
+  file_picker: ^12.0.0
+  flutter_map: ^7.0.2
+  geolocator: ^14.0.0
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  latlong2: ^0.9.1
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  pdf: ^3.11.1
+  proj4dart: ^2.1.0
+  share_plus: ^13.3.1
+  sqflite: ^2.3.3+1
+  supabase_flutter: ^2.8.0
+  xml: ^6.5.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.5.0
+  image: 4.3.0
+  cryptography: 2.7.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
