@@ -1,4 +1,4 @@
-[@andrebejo024-big](https://github.com/andrebego024-big).
+[@andrebejo024-big](https://github.com/andrebejo024-big).
 | Nama | Nur Faatihah Ashar] |
 | NIM | V126241002 |
 | Mata Kuliah | Mobile SIG |
