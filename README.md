@@ -1,3 +1,9 @@
+[@andrebejo024-big](https://github.com/andrebego024-big).
+| Nama | Nur Faatihah Ashar] |
+| NIM | V126241002 |
+| Mata Kuliah | Mobile SIG |
+| Program Studi | Penginderaan Jauh dan Sistem Informasi Geografis
+
 # GeoMap Mobile
 
 Aplikasi GIS survei lapangan **offline-first** berbasis **Flutter (Dart 3)** dengan penyimpanan lokal **SQLite (`sqflite`)**, peta interaktif **`flutter_map`** (+ dukungan tile offline **MBTiles**), transformasi koordinat **`proj4dart`**, serta sinkronisasi cloud opsional via **Supabase**.
