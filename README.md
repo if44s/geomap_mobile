@@ -32,27 +32,29 @@ Aplikasi GIS survei lapangan **offline-first** berbasis **Flutter (Dart 3)** den
    - Perangkat admin menjadi peer yang melayani transfer langsung sementara. Payload proyek dan foto dienkripsi AES-GCM memakai kunci undangan; kata sandi anggota tidak dikirim.
    - Perubahan disimpan lokal saat offline dan perangkat anggota mencoba sinkronisasi otomatis setiap 30 detik saat admin dapat dijangkau. Status sinkronisasi tampil di bar bawah peta.
 
-## Cara Menjalankan di Windows + VS Code + Android
-1. Pastikan **Flutter SDK**, **Android Studio / Android SDK**, dan **Java JDK 17** sudah terpasang di Windows.
-   - Aktifkan **Developer Mode** Windows melalui **Settings > System > For developers** agar pembuatan symlink Flutter diizinkan.
-2. Ekstrak hasil unduhan ZIP dan buka folder `geomap_mobile` di terminal VS Code:
+## Cara Menjalankan di Windows
+1. Pastikan **Git**, **Flutter SDK**, **Android Studio / Android SDK**, dan **Java JDK 17** sudah terpasang. Periksa konfigurasi Flutter dengan:
    ```powershell
-   cd geomap_mobile
-   flutter create --platforms=android .
+   flutter doctor
    ```
-   *(Catatan: `AndroidManifest.xml` dan `android/gradle.properties` sudah disertakan; jika ditanya menimpa file, pilih pertahankan milik proyek atau periksa izin lokasi/kamera).*
+2. Clone repository dan masuk ke folder proyek:
+   ```powershell
+   git clone https://github.com/if44s/geomap_mobile.git
+   cd geomap_mobile
+   ```
+   Folder konfigurasi Android sudah tersedia di repository, jadi tidak perlu menjalankan `flutter create`.
 3. Unduh dependensi dan verifikasi kode:
    ```powershell
    flutter pub get
    flutter analyze
    flutter test
    ```
-4. Jalankan ke perangkat Android fisik (USB Debugging aktif):
+4. Hubungkan perangkat Android fisik dengan **USB debugging** aktif, lalu jalankan:
    ```powershell
    flutter devices
    flutter run
    ```
-5. *(Opsional)* Jika menggunakan sinkronisasi cloud Supabase, jalankan dengan `--dart-define`:
+5. *(Opsional)* Untuk menggunakan sinkronisasi cloud Supabase, jalankan dengan `--dart-define`:
    ```powershell
    flutter run --dart-define=SUPABASE_URL=https://PROJECT.supabase.co --dart-define=SUPABASE_ANON_KEY=YOUR_ANON_KEY
    ```
